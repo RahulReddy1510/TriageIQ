@@ -1,0 +1,5 @@
+Customer name: Sample User
+Email: user@example.test
+
+I tried to submit a trade this morning and the dashboard just kept spinning. It said pending for a long time, then it failed. The issue happened twice between 09:30 and 09:40 GST. I also saw a message that said broker timeout. I need confirmation that the order was not duplicated.
+

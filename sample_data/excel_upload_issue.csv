@@ -1,0 +1,5 @@
+batch_id,workflow,status,error,created_at
+SETTLE-1001,settlement-export,failed,Missing settlement rows for AED cash account group,2026-05-28T06:10:00+04:00
+SETTLE-1002,settlement-export,success,,2026-05-28T06:12:00+04:00
+SETTLE-1003,settlement-export,failed,Excel export column mismatch for settlement_date,2026-05-28T06:15:00+04:00
+

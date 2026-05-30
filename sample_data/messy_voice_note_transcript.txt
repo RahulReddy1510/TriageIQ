@@ -1,0 +1,2 @@
+Uh so basically the broker thing is not working properly this morning. A few users are saying they clicked submit trade and it just stayed pending, like it did not confirm or reject. I think it happened around 9:35 GST. One person said they saw HTTP 504 Gateway Timeout. The retry queue looked high and confirmations were delayed. Please check if the order got duplicated because the customer is worried they may have submitted twice.
+

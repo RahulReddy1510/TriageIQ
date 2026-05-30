@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+coverage/
+*.log
+!sample_data/*.log
+*.err
+*.db
+uploads/
+.DS_Store

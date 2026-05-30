@@ -1,0 +1,2 @@
+The trading dashboard loads positions slowly after market open. Filters take more than 20 seconds, and the positions table sometimes renders blank until the page is refreshed. The issue affects users with large position history and appears after the latest dashboard release.
+

@@ -1,0 +1,11 @@
+Source: Broker API error
+Timestamp: 2026-05-28 09:34 GST
+
+Broker order placement started timing out during the market open window. The gateway returned HTTP 504 for several order submission attempts. The retry queue increased quickly and order confirmation messages were delayed. Affected users reported that the trading screen kept showing pending status after submit.
+
+Example error:
+POST /broker/orders -> 504 Gateway Timeout
+trace_id: sample-trace-7842
+account ACCT-204884
+ip 10.11.4.21
+
